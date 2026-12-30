@@ -1,0 +1,6 @@
+{
+  "name": "Innovation Radar AI",
+  "description": "Discover the latest cross-industry innovations with Google Search grounding, generate executive newsletters, and send them individually through Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
